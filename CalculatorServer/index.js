@@ -12,7 +12,7 @@ app.get("/", (req, res) => {
 app.get("/add", (req, res) => {
     const a = Number(req.query.a);
     const b = Number(req.query.b);
-    res.send(`Result: ${a + b}`);
+   res.send(`Addition Result is: ${a + b}`);
 });
 
 // SUBTRACT
